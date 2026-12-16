@@ -6,9 +6,11 @@ Eczaneler için veresiye ve tahsilat, hasta takibi, ilaç ve rapor hatırlatma, 
 
 **[Eczane Defter kurulum dosyasını indir](https://github.com/ECZANEDEFTER/guncelleme/releases/latest/download/Eczane-Defter-Kurulum.exe)** (Windows 10 ve 11, yaklaşık 40 MB)
 
+**Kurmak için kurulum şifresi gerekir.** Şifreyi programı size öneren kişiden isteyin.
+
 ## Kurulum
 
-İnen dosyaya çift tıklayıp "Kur" deyin; yönetici şifresi gerekmez. Açılan sihirbaz adım adım sorar. Çıkan kurtarma anahtarını yazdırıp saklayın: şifre unutulursa verilere yalnız onunla ulaşılır.
+İnen dosyaya çift tıklayın, kurulum şifresini yazıp "Kur" deyin; yönetici şifresi gerekmez. Açılan sihirbaz adım adım sorar. Çıkan kurtarma anahtarını yazdırıp saklayın: defter şifresi unutulursa verilere yalnız onunla ulaşılır.
 
 Kurulum dosyasında henüz kod imzası yoktur, bu yüzden Windows "bilgisayarınızı korudu" uyarısı gösterebilir. Dosyayı bu sayfadan indirdiyseniz "Ek bilgi" ve "Yine de çalıştır" ile devam edebilirsiniz.
 
@@ -18,4 +20,4 @@ Kurulum dosyasında henüz kod imzası yoktur, bu yüzden Windows "bilgisayarın
 
 ## Güncelleme
 
-Kurulu program yeni sürümleri buradan kendisi indirir. Releases bölümündeki .mzg ve surum.json dosyaları bunun içindir, elle indirmeniz gerekmez.
+Kurulu program yeni sürümleri buradan kendisi indirir, şifre sormaz. Releases bölümündeki .mzg ve surum.json dosyaları bunun içindir, elle indirmeniz gerekmez.
